@@ -339,7 +339,7 @@ An exploratory data analysis project focused on e-commerce sales and customer in
 
 ---
 
-### 🧠 Insurance Charges Analysis — Machine Learning
+## Insurance Charges Analysis — Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
